@@ -1,2 +1,10 @@
-# proyecto_python-mi_portafolio_web-analisis_datos_ai.
-Repositorio con proyectos académicos desarrollados en Python, desarrollo web básico y análisis de datos, enfocados en fortalecer la lógica de programación y habilidades técnicas.
+# Proyecto: Análisis de Datos con Python
+Este proyecto utiliza Python, Pandas y Matplotlib para analizar datos de
+ventas de una empresa.
+## Tecnologías
+- Python
+- Pandas
+- Jupyter Notebook
+## Autor
+Carlos Efrain De La Cruz Chavez
+[LinkedIn](www.linkedin.com/in/carlos-chavez-aa78a5394)
